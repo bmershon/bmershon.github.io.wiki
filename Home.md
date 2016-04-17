@@ -1,3 +1,6 @@
+Brooks Mershon
+==============
+_B.S. in Computer Science from Duke University._
 ## Projects
 
 <a name="specular-reflections" href="#image-sources">#</a><b> Specular Reflections</b>
