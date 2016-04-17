@@ -1,2 +1,3 @@
 ### Links
-[bl.ocks.org/bmershon](http://bl.ocks.org/bmershon)
+[bl.ocks.org](http://bl.ocks.org/bmershon)
+[Flickr](https://www.flickr.com/photos/brooksmershon/albums)
