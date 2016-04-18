@@ -1,1 +1,1 @@
-I can be reached at **mershon** _DOT_ **brooks** AT gmail.com.
+I can be reached at **mershon** _DOT_ **brooks** _AT_ gmail.com.
