@@ -1,3 +1,6 @@
+Brooks Mershon
+==============
+
 ## Projects
 
 <a name="specular-reflections" href="#image-sources">#</a><b> Specular Reflections</b>
