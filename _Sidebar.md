@@ -1,4 +1,4 @@
-[Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
+#### [Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
 
 ### Links
 
