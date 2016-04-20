@@ -1,3 +1,5 @@
+[Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
+
 ### Links
 
 * [bl.ocks.org](http://bl.ocks.org/bmershon)
