@@ -4,7 +4,7 @@ Brooks Mershon
 <a name="specular-reflections" href="#image-sources">#</a><b> Specular Reflections (Echo Simulator 2016)</b>
 <a href="https://github.com/bmershon/image-sources"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/image-sources/teaser.png" width="100%" alt="specular-reflections"></a>
 
-<a name="wikiblocks" href="#image-sources">#</a><b> WikiBlocks</b>
+<a name="wikiblocks" href="#image-sources">#</a><b> WikiBlocks</b> [DEMO](https://vimeo.com/147680387)
 <a href="https://github.com/bmershon/wikiblocks-chrome"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/wikiblocks/teaser.png" width="100%" alt="specular-reflections"></a>
 
 <a name="wikiblocks" href="#nuclear-testing">#</a><b> Context Sensitive Label Placement</b>
