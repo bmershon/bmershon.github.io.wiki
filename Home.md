@@ -10,5 +10,5 @@ Brooks Mershon
 <a name="wikiblocks" href="#nuclear-testing">#</a><b> Context Sensitive Label Placement</b>
 <a href="http://bl.ocks.org/bmershon/f84b7b31bc2ac92f2e30"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nuclear/teaser.png" width="100%" alt="specular-reflections"></a>
 
-<a name="topology" href="#topology">#</a><b> Teaching Topology with Code</b>
-<a href="http://bl.ocks.org/bmershon/412b8071cea41d4671aa"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="specular-reflections"></a>
+<a name="topology" href="#topology">#</a><b> Teaching Topology with Code [PDF](http://bl.ocks.org/bmershon/412b8071cea41d4671aa)</b>
+<a href="http://bl.ocks.org/bmershon/41bc67cfedf95f7d196d"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="specular-reflections"></a>
