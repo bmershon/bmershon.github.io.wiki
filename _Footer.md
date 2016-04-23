@@ -1,1 +1,1 @@
-I can be reached at **mershon** _DOT_ **brooks** _AT_ gmail.com.
+_B.S. in Computer Science from Duke University._
