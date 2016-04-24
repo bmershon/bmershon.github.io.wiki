@@ -5,13 +5,13 @@ Brooks Mershon
 <a href="https://github.com/bmershon/image-sources"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/image-sources/teaser.png" width="100%" alt="specular-reflections"></a>
 
 <a name="wikiblocks" href="#image-sources">#</a><b> WikiBlocks [[VIDEO](https://vimeo.com/147680387)]</b> 
-<a href="https://github.com/bmershon/wikiblocks-chrome"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/wikiblocks/teaser.png" width="100%" alt="specular-reflections"></a>
+<a href="https://github.com/bmershon/wikiblocks-chrome"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/wikiblocks/teaser.png" width="100%" alt="wikiblocks"></a>
 
-<a name="wikiblocks" href="#nuclear-testing">#</a><b> Context Sensitive Label Placement</b>
-<a href="http://bl.ocks.org/bmershon/f84b7b31bc2ac92f2e30"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nuclear/teaser.png" width="100%" alt="specular-reflections"></a>
+<a name="nuclear" href="#nuclear-testing">#</a><b> Context Sensitive Label Placement</b>
+<a href="http://bl.ocks.org/bmershon/f84b7b31bc2ac92f2e30"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nuclear/teaser.png" width="100%" alt="nuclear-testing"></a>
 
 <a name="topology" href="#topology">#</a><b> Teaching Topology with Code [[PDF](http://bl.ocks.org/bmershon/412b8071cea41d4671aa)]</b>
-<a href="http://bl.ocks.org/bmershon/41bc67cfedf95f7d196d"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="specular-reflections"></a>
+<a href="http://bl.ocks.org/bmershon/41bc67cfedf95f7d196d"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="topology-with-applications"></a>
 
-<a name="wikiblocks" href="#nevada-wilderness">#</a><b> Reid's Conservation Legacy</b>
+<a name="nevada-wilderness" href="#nevada-wilderness">#</a><b> Reid's Conservation Legacy</b>
 <a href="https://github.com/bmershon/published-urls#reids-conservation-legacy"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nevada/teaser.png" width="100%" alt="nevada-wilderness"></a>
