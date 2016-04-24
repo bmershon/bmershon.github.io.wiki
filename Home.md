@@ -14,4 +14,4 @@ Brooks Mershon
 <a href="http://bl.ocks.org/bmershon/41bc67cfedf95f7d196d"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="specular-reflections"></a>
 
 <a name="wikiblocks" href="#nevada-wilderness">#</a><b> Reid's Conservation Legacy</b>
-<a href="https://github.com/bmershon/published-urls#reids-conservation-legacy"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nevada/teaser.png" width="100%" alt="specular-reflections"></a>
+<a href="https://github.com/bmershon/published-urls#reids-conservation-legacy"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/nevada/teaser.png" width="100%" alt="nevada-wilderness"></a>
