@@ -1,6 +1,9 @@
 Brooks Mershon
 ==============
 
+<a name="procrustes" href="#image-sources">#</a><b> Procrustes Alignment of 3D Meshes</b>
+<a href="https://github.com/bmershon/procrustes"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/procrustes/teaser.png" width="100%" alt="procrustes-alignment"></a>
+
 <a name="specular-reflections" href="#image-sources">#</a><b> Specular Reflections (Echo Simulator 2016)</b>
 <a href="https://github.com/bmershon/image-sources"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/image-sources/teaser.png" width="100%" alt="specular-reflections"></a>
 
