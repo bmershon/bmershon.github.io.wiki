@@ -5,5 +5,6 @@
 * [Github](https://github.com/bmershon/)
 * [bl.ocks.org](http://bl.ocks.org/bmershon)
 * [Twitter](https://twitter.com/bgmershon)
+* [Medium](https://medium.com/@MershonBrooks)
 * [Flickr](https://www.flickr.com/photos/brooksmershon/albums)
 * [Brooks's Fieldnotes](https://github.com/bmershon/Fieldnotes/wikis)
