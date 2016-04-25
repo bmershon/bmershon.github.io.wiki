@@ -1,1 +1,1 @@
-_B.S. in Computer Science from Duke University._
+_B.S. in Computer Science from Duke University (Expected May 2016)._
