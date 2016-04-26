@@ -1,6 +1,9 @@
 Brooks Mershon
 ==============
 
+<a name="equidecompose" href="#shape-google">#</a><b> Equidecomposability (under development)</b>
+<a href="https://github.com/bmershon/d3-equidecompose"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/equidecompose/teaser.png" width="100%" alt="equidecompose"></a>
+
 <a name="laplacian-editing" href="#shape-google">#</a><b> Laplacian Mesh Editing</b>
 <a href="https://github.com/bmershon/procrustes"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/laplacian/teaser.png" width="100%" alt="laplacian-editing"></a>
 
