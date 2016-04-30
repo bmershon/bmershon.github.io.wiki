@@ -1,4 +1,5 @@
-Brooks Mershon
+Brooks Mershon <img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust03.png" alt="Brooks Mershon Bust"
+         title="Brooks Mershon (bust)" align="right" />
 ==============
 
 <a name="equidecompose" href="#shape-google">#</a><b> Equidecomposability (under development)</b>
