@@ -1,9 +1,6 @@
 Brooks Mershon 
 ==============
 
-<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust03.png" alt="Brooks Mershon Bust"
-         width="50%" title="Brooks Mershon (bust)" align="right" />
-
 <a name="equidecompose" href="#shape-google">#</a><b> Equidecomposability (under development)</b>
 <a href="https://github.com/bmershon/d3-equidecompose"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/equidecompose/teaser.png" width="100%" alt="equidecompose"></a>
 
