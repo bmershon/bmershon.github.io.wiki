@@ -11,3 +11,6 @@
 * [Medium](https://medium.com/@MershonBrooks)
 * [Flickr](https://www.flickr.com/photos/brooksmershon/albums)
 * [Brooks's Fieldnotes](https://github.com/bmershon/Fieldnotes/wikis)
+
+<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust01.png" alt="Brooks Mershon Bust"
+         width="100%" title="Brooks Mershon (bust)" align="right" />
