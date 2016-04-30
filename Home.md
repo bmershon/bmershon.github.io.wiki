@@ -8,7 +8,7 @@ Brooks Mershon
 <a href="https://github.com/bmershon/laplacian-meshes"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/laplacian/teaser.png" width="100%" alt="laplacian-meshes"></a>
 
 <a name="shape-google" href="#shape-google">#</a><b> Shape Descriptors</b>
-<a href="https://github.com/bmershon/procrustes"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/shape-google/teaser.png" width="100%" alt="shape-descriptors"></a>
+<a href="https://github.com/bmershon/shape-google"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/shape-google/teaser.png" width="100%" alt="shape-descriptors"></a>
 
 <a name="procrustes" href="#image-sources">#</a><b> Procrustes Alignment of 3D Meshes</b>
 <a href="https://github.com/bmershon/procrustes"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/procrustes/teaser.png" width="100%" alt="procrustes-alignment"></a>
