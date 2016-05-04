@@ -2,7 +2,6 @@
          width="90%" title="Brooks Mershon (bust)" align="right" />
 
 #### [Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
-
 #### [Github](https://github.com/bmershon/)
 #### [bl.ocks.org](http://bl.ocks.org/bmershon)
 #### [Twitter](https://twitter.com/bgmershon)
