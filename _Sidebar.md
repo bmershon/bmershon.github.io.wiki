@@ -1,4 +1,4 @@
-<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust03.png" alt="Brooks Mershon Bust"
+<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust02.png" alt="Brooks Mershon Bust"
          width="90%" title="Brooks Mershon (bust)" align="right" />
 
 #### [Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
