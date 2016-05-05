@@ -7,7 +7,7 @@
 #### [Twitter](https://twitter.com/bgmershon)
 #### [Medium](https://medium.com/@MershonBrooks)
 #### [Flickr](https://www.flickr.com/photos/brooksmershon/albums)
-#### [Brooks's Fieldnotes](https://github.com/bmershon/Fieldnotes/wikis)
+#### [Brooks's Fieldnotes](https://github.com/bmershon/fieldnotes/wikis)
 
 <img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust01.png" alt="Brooks Mershon Bust"
          width="90%" title="Brooks Mershon (bust)" align="right" />
