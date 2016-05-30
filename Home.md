@@ -1,6 +1,9 @@
 Brooks Mershon 
 ==============
 
+<a name="hofstadter-sequences" href="#hofstadter-sequences">#</a><b> Hofstadter Sequences</b>
+<a href="http://bl.ocks.org/bmershon/372fe12a6d2b560513b3aa8d6c5a4b31"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/hofstadter-sequences/teaser.png" width="100%" alt="Hofstadter sequences"></a>
+
 <a name="equidecompose" href="#equidecompose">#</a><b> Equidecomposability</b>
 <a href="https://github.com/bmershon/d3-equidecompose"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/equidecompose/teaser.png" width="100%" alt="equidecompose"></a>
 
