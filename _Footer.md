@@ -1,3 +1,3 @@
-Currently [@SketchUp](http://www.sketchup.com/).
+Currently [@SketchUp](https://twitter.com/SketchUp).
 
 _B.S. in Computer Science from Duke University (May 2016)._
