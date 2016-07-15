@@ -15,3 +15,5 @@
 
 [<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust01.png" alt="Brooks Mershon Bust"
          width="95%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/head-scan)
+
+<img width="95%" src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/parrot/parrot.gif>
