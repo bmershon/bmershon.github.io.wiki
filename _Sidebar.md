@@ -10,7 +10,8 @@
          width="95%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/head-scan)
 #### [→ Twitter](https://twitter.com/bgmershon)
 #### [→ Medium](https://medium.com/@MershonBrooks)
-#### [→ Flickr](https://www.flickr.com/photos/brooksmershon/albums)
+#### [[<img src="https://github.com/bmershon/bmershon.github.io/blob/master/img/parrot/rightparrot.gif" alt="Life's a party." width="35px" title="Super fun." margin-left=auto />](https://github.com/bmershon)
+ Flickr](https://www.flickr.com/photos/brooksmershon/albums)
 #### [→ Fieldnotes](https://github.com/bmershon/fieldnotes/wikis)
 
 [<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust01.png" alt="Brooks Mershon Bust"
