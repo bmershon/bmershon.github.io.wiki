@@ -1,3 +1,3 @@
-[<img src="https://github.com/bmershon/bmershon.github.io/blob/master/img/parrot/parrot.gif" alt="Life's a party." width="35px" title="Super fun." margin-left=auto />](https://github.com/bmershon) Currently [@SketchUp](https://twitter.com/SketchUp). [<img src="https://github.com/bmershon/bmershon.github.io/blob/master/img/parrot/rightparrot.gif" alt="Life's a party." width="35px" title="Super fun." margin-left=auto />](https://github.com/bmershon)
+Currently [@SketchUp](https://twitter.com/SketchUp).
 
 _B.S. in Computer Science from Duke University (May 2016)._ 
