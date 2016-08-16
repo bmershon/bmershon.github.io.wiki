@@ -37,5 +37,5 @@ Brooks Mershon
 <a name="topology" href="#topology">#</a><b> Teaching Topology with Code [[PDF](http://bl.ocks.org/bmershon/412b8071cea41d4671aa)]</b>
 <a href="http://bl.ocks.org/bmershon/41bc67cfedf95f7d196d"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="topology-with-applications"></a>
 
-<a name="Flickr" href="#Flickr">#</a><b> Flickr</b>
+<a name="Flickr" href="#Flickr">#</a><b> Flickr [Medium]</b>
 <a href="https://medium.com/@MershonBrooks/flickr-d1d7eb09d5c6#.tt1jo7ern"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/flickr/teaser.png" width="100%" alt="Chain Fence and Spinning Can"></a>
