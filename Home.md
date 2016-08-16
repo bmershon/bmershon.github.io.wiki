@@ -1,6 +1,9 @@
 Brooks Mershon 
 ==============
 
+<a name="siggraph-2016" href="#siggraph-2016">#</a><b> SIGGRAPH 2016: A Wide-Eyed Account</b>
+<a href="https://github.com/bmershon/siggraph-2016/raw/master/siggraph-2016.pdf"><img src="https://github.com/bmershon/bmershon.github.io/blob/master/img/siggraph-2016/teaser.png" width="100%" alt="SIGGRAPH 2016 Report"></a>
+
 <a name="hofstadter-sequences" href="#hofstadter-sequences">#</a><b> Hofstadter Sequences</b>
 <a href="http://bl.ocks.org/bmershon/372fe12a6d2b560513b3aa8d6c5a4b31"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/hofstadter-sequences/teaser.png" width="100%" alt="Hofstadter sequences"></a>
 
