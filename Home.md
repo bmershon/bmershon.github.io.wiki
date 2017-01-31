@@ -38,7 +38,7 @@ Brooks Mershon
 <a href="https://www.washingtonpost.com/graphics/sports/cy-young-tracker/"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/cy-young/teaser.png" width="100%" alt="Cy Young Tracker"></a>
 
 <a name="topology" href="#topology">#</a><b> Teaching Topology with Code [[PDF](https://github.com/bmershon/teaching-topology-with-code/raw/master/teaching_topology_with_code.pdf)] [[SRC](https://github.com/bmershon/teaching-topology-with-code)]</b>
-<a href="https://github.com/bmershon/teaching-topology-with-code/raw/master/teaching_topology_with_code.pdf"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="topology-with-applications"></a>
+<a href="https://github.com/bmershon/teaching-topology-with-code/blob/master/README.md"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/topology/teaser.png" width="100%" alt="topology-with-applications"></a>
 
 <a name="Flickr" href="#Flickr">#</a><b> Flickr [[Medium](https://medium.com/@MershonBrooks/flickr-d1d7eb09d5c6#.tt1jo7ern)]</b>
 <a href="https://medium.com/@MershonBrooks/flickr-d1d7eb09d5c6#.tt1jo7ern"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/flickr/teaser.png" width="100%" alt="Chain Fence and Spinning Can"></a>
