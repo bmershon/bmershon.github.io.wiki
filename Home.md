@@ -1,11 +1,5 @@
-[<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust01.png" alt="Brooks Mershon Bust"
-         width="32%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/head-scan)
-[<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust02.png" alt="Brooks Mershon Bust"
-         width="32%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/head-scan)
-[<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust03.png" alt="Brooks Mershon Bust"
-         width="32%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/head-scan)
-
-# Brooks Mershon
+Brooks Mershon
+=========
 
 <a name="category-theory" href="#cateogyr-theory">#</a><b> Category Theory (self-study module) [[Wiki](https://github.com/bmershon/spivak-category-theory/wiki)]</b>
 <a href="https://github.com/bmershon/spivak-category-theory"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/category-theory/teaser.png" width="100%" alt="Category Theory"></a>
