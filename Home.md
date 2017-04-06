@@ -1,7 +1,10 @@
 Brooks Mershon
 =========
 
-<a name="category-theory" href="#cateogyr-theory">#</a><b> Category Theory (self-study module) [[Wiki](https://github.com/bmershon/spivak-category-theory/wiki)]</b>
+<a name="fm2gp" href="#fm2gp">#</a><b> From Mathematics to Generic Programming</b>
+<a href="https://github.com/bmershon/fm2gp"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/fm2gp/teaser.png" width="100%" alt="From Mathematics to Generic Programming"></a>
+
+<a name="category-theory" href="#category-theory">#</a><b> Category Theory (self-study module) [[Wiki](https://github.com/bmershon/spivak-category-theory/wiki)]</b>
 <a href="https://github.com/bmershon/spivak-category-theory"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/category-theory/teaser.png" width="100%" alt="Category Theory"></a>
 
 <a name="siggraph-2016" href="#siggraph-2016">#</a><b> SIGGRAPH 2016: A Wide-Eyed Account [[PDF](https://github.com/bmershon/siggraph-2016/raw/master/main.pdf)] [[SRC](https://github.com/bmershon/siggraph-2016)]</b>
