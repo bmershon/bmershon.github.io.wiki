@@ -1,4 +1,4 @@
-Currently working [@SketchUp](https://twitter.com/SketchUp).
+Currently working [@SketchUp](https://twitter.com/SketchUp). Check it out [in the browser](https://www.sketchup.com/products/my-sketchup)!
 
 _B.S. in Computer Science from Duke University (May 2016)._
 
