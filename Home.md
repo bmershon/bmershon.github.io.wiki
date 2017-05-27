@@ -2,7 +2,7 @@ Brooks Mershon
 =========
 
 <a name="little-schemer" href="#little-schemer">#</a><b> The Little Schemer [code]</b>
-<a href="https://github.com/bmershon/little-scemer"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/little-schemer/teaser.png" width="100%" alt="The Little Schemer [code]"></a>
+<a href="https://github.com/bmershon/little-schemer"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/little-schemer/teaser.png" width="100%" alt="The Little Schemer [code]"></a>
 
 <a name="fm2gp" href="#fm2gp">#</a><b> From Mathematics to Generic Programming</b>
 <a href="https://github.com/bmershon/fm2gp"><img src="https://raw.githubusercontent.com/bmershon/bmershon.github.io/master/img/fm2gp/teaser.png" width="100%" alt="From Mathematics to Generic Programming"></a>
