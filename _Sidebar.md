@@ -1,7 +1,6 @@
-#### [→ Résumé](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
+#### [→ Résumé [PDF]](https://github.com/bmershon/bmershon.github.io/raw/master/documents/resume/mershon-resume.pdf)
 #### [→ GitHub](https://github.com/bmershon/)
 #### [→ bl.ocks.org](http://bl.ocks.org/bmershon)
 #### [→ What I'm Reading](https://github.com/bmershon/catalog/wiki)
 #### [→ Flickr](https://www.flickr.com/photos/brooksmershon/albums)
 #### [→ Medium](https://medium.com/@BrooksMershon)
-#### [→ Twitter](https://twitter.com/bgmershon)
